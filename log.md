@@ -1,11 +1,5 @@
 # Learning Log
 
-## Format
+Games: not played in a month. No games during blocks. Saturday after 9 pm only, if at all
 
-- **Date:** YYYY-MM-DD
-- **Focus:** Topic or lab
-- **Progress:** What I completed
-- **Notes:** Lessons, commands, and observations
-- **Next:** The next practical step
 
-<!-- Add entries newest first. -->
